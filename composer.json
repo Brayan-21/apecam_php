@@ -1,0 +1,18 @@
+{
+    "name": "brayan/apecam_php",
+    "autoload": {
+        "psr-4": {
+            "Brayan\\ApecamPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Brayan Christian",
+            "email": "prof-brayan@outlook.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^6.11",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
